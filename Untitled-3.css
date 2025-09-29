@@ -1,0 +1,142 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/* ---------------- GLOBAL LINKS ---------------- */
+a:link {
+  color: #f6f5f2;
+}
+a:visited {
+  color: #f6f5f2;
+}
+a:hover {
+  color: #8f8e7f;
+}
+a:active {
+  color: #8fb135;
+}
+
+/* ---------------- BODY ---------------- */
+body {
+  background-color: #f6f5f2; 
+  color: #1d3215;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+#headerdiv {
+  background-color: #1d3215; 
+  font-size: 50px; 
+  text-align: center; 
+  color: #f6f5f2; 
+  padding: 25px;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+#navdiv {
+  text-align: center;
+  background-color: #487531;
+  color: #f6f5f2;
+  padding: 15px;
+}
+
+/* ---------------- CONTENT BLOCKS ---------------- */
+#grablediv {
+  padding: 15px;
+}
+
+.threecolumns {
+  width: 31%;
+  padding: 15px;
+  float: left;
+}
+.threecolumns:hover {
+  box-shadow: 0px 0px 5px 5px #cccccc;
+}
+
+/* ---------------- FOOTER ---------------- */
+#footer {
+  text-align: center; 
+  background-color: #487531; 
+  color: #f6f5f2; 
+  padding: 15px; 
+  font-size: 12px;
+}
+
+/* ---------------- ABOUT SECTION ---------------- */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-media {
+  flex: 1 1 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.about video {
+  width: 100%;
+  max-width: 400px; /* controls video size */
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.about-text {
+  flex: 2 1 500px;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  color: #1B1B1B;
+  line-height: 1.8;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+  width: 90%;                /* narrower than full width */
+  max-width: 1100px;         /* don’t stretch too wide */
+  margin: 0 auto;            /* center horizontally */
+  height: 60vh;              /* smaller height */
+  background-color: #722F37;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* move text to bottom */
+  align-items: center;
+  text-align: center;
+  color: #F8F1E4;
+  position: relative;
+  padding: 40px 60px;        /* balanced padding */
+  border-radius: 20px;       /* optional: rounded corners */
+}
+
+.hero-content {
+  z-index: 1;
+  max-width: 900px;          /* keep text from being too wide */
+  margin-bottom: 40px;       /* push text off the very bottom */
+}
+
+/* ---------------- MEDIA QUERIES ---------------- */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-media, .about-text {
+    flex: 1 1 100%;
+  }
+  .about video {
+    max-width: 100%;
+  }
+
+  .hero {
+    width: 95%;              /* give more room on smaller screens */
+    height: 50vh;            /* adjust height for phones */
+    padding: 30px 20px;
+  }
+  .hero-content {
+    margin-bottom: 20px;
+  }
+}

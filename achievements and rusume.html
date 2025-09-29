@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaylee Chavez - Achievements & Resume</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    /* Color Palette
+      Charcoal: #2d2d2d
+      Wine Red: #722f37
+      Dairy Cream: #fdf5e6
+      Dusty Rose: #c78b8b
+    */
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdf5e6;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2.5em 0;
+      border-bottom: 4px solid #c78b8b;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8em;
+    }
+
+    nav {
+      background-color: #722f37;
+      text-align: center;
+      padding: 0.9em 0;
+    }
+
+    nav a {
+      color: #fdf5e6;
+      text-decoration: none;
+      margin: 0 1em;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #c78b8b;
+    }
+
+    section {
+      padding: 3em 2em;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      color: #722f37;
+      margin-bottom: 0.5em;
+      font-size: 2.2em;
+      text-align: center;
+    }
+
+    section p {
+      text-align: center;
+      max-width: 850px;
+      margin: 0 auto 2.5em auto;
+      font-size: 1.1em;
+      color: #444;
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      margin: 2em auto;
+      padding: 1em 0;
+      max-width: 800px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      width: 4px;
+      background: #c78b8b;
+      top: 0;
+      bottom: 0;
+      margin-left: -2px;
+    }
+
+    .timeline-item {
+      padding: 1.5em;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      position: relative;
+      width: 46%;
+      margin-bottom: 2.5em;
+    }
+
+    .timeline-item h3 {
+      margin-top: 0;
+      font-family: 'Playfair Display', serif;
+      color: #722f37;
+      font-size: 1.4em;
+    }
+
+    .timeline-item p {
+      margin: 0.5em 0 0;
+      font-size: 1em;
+      line-height: 1.5em;
+    }
+
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      top: 20px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #722f37;
+      border: 3px solid #fdf5e6;
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .left::after {
+      right: -10px;
+    }
+
+    .right {
+      left: 54%;
+    }
+
+    .right::after {
+      left: -10px;
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5em;
+      margin-top: 2em;
+    }
+
+    .skill-card {
+      background: #fff;
+      border: 2px solid #c78b8b;
+      border-radius: 14px;
+      padding: 1.5em;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+
+    .skill-card h3 {
+      margin: 0 0 0.6em 0;
+      color: #722f37;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2em;
+    }
+
+    footer {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em;
+      border-top: 3px solid #c78b8b;
+      margin-top: 3em;
+    }
+
+    @media (max-width: 768px) {
+      .timeline::before {
+        left: 8px;
+      }
+      .timeline-item {
+        width: 100%;
+        margin-left: 25px;
+      }
+      .timeline-item.right {
+        left: 0;
+      }
+      .timeline-item.left::after, 
+      .timeline-item.right::after {
+        left: -25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Achievements & Resume</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Intro -->
+  <section>
+    <h2>My Journey</h2>
+    <p>
+      From pageantry to academics, I’ve embraced opportunities that challenge me to grow and inspire others.  
+      Here is a look at the milestones and skills that define my path so far.
+    </p>
+  </section>
+
+  <!-- Timeline -->
+  <section>
+    <h2>Milestones</h2>
+    <div class="timeline">
+
+      <div class="timeline-item left">
+        <h3>2025 – Crowned Ms. Oceanside</h3>
+        <p>Honored to represent my community with grace, confidence, and leadership.</p>
+      </div>
+
+      <div class="timeline-item right">
+        <h3>2025 – UC San Diego Aspirations</h3>
+        <p>Accepted to UCSD, with a vision of combining education, modeling, and artistry.</p>
+      </div>
+
+      <div class="timeline-item left">
+        <h3>2024 – Freelance Makeup Artist</h3>
+        <p>Launched my own makeup services, specializing in pageant glam and natural beauty looks.</p>
+      </div>
+
+      <div class="timeline-item right">
+        <h3>2023 – Modeling Career</h3>
+        <p>Began professional modeling, building a diverse portfolio from editorial to lifestyle work.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills & Strengths</h2>
+    <div class="skills">
+      <div class="skill-card">
+        <h3>Modeling</h3>
+        <p>Editorial, lifestyle, and pageant runway experience.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Makeup Artistry</h3>
+        <p>Proficiency in natural, glam, and stage-ready beauty looks.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Public Speaking</h3>
+        <p>Confident communicator with stage presence and leadership poise.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Academic Ambition</h3>
+        <p>Future UCSD student passionate about education and growth.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section>
+    <h2>Looking Ahead</h2>
+    <p>
+      I am always seeking opportunities to learn, grow, and inspire.  
+      Whether through modeling, artistry, or academics, I strive to create meaningful connections and impact.  
+      This is only the beginning of my journey. ✨
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2025 Kaylee Chavez. All rights reserved.
+  </footer>
+</body>
+</html>

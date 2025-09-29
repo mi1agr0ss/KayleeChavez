@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Kaylee Chavez</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    /* Color Palette
+      Charcoal: #2d2d2d
+      Wine Red: #722f37
+      Dairy Cream: #fdf5e6
+      Dusty Rose: #c78b8b
+    */
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdf5e6;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em 0;
+      border-bottom: 4px solid #c78b8b;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6em;
+    }
+
+    nav {
+      background-color: #722f37;
+      text-align: center;
+      padding: 0.8em 0;
+    }
+
+    nav a {
+      color: #fdf5e6;
+      text-decoration: none;
+      margin: 0 1em;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #c78b8b;
+    }
+
+    /* Hero Section */
+    .contact-hero {
+      text-align: center;
+      padding: 3em 2em;
+      background: linear-gradient(rgba(114,47,55,0.85), rgba(114,47,55,0.85)), url("IMG_5762.jpg") center/cover no-repeat;
+      color: #fdf5e6;
+    }
+
+    .contact-hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4em;
+      margin-bottom: 0.5em;
+    }
+
+    .contact-hero p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Side-by-side layout */
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2em;
+      max-width: 1200px;
+      margin: 3em auto;
+      padding: 0 1em;
+    }
+
+    .calendar-section, .contact-section {
+      flex: 1 1 450px;
+      background: #fffdf8;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      padding: 2em;
+    }
+
+    /* Calendar Section */
+    .calendar-section h3 {
+      font-family: 'Playfair Display', serif;
+      color: #722f37;
+      font-size: 2em;
+      margin-bottom: 1em;
+      text-align: center;
+    }
+
+    .calendar-frame {
+      border: 2px solid #c78b8b;
+      border-radius: 12px;
+      width: 100%;
+      height: 500px;
+    }
+
+    /* Contact Form */
+    .contact-section h3 {
+      font-family: 'Playfair Display', serif;
+      color: #722f37;
+      font-size: 2em;
+      margin-bottom: 1em;
+      text-align: center;
+    }
+
+    form {
+      display: grid;
+      gap: 1.5em;
+    }
+
+    input, textarea {
+      padding: 1em;
+      border-radius: 10px;
+      border: 2px solid #c78b8b;
+      font-size: 1em;
+      font-family: 'Open Sans', sans-serif;
+      resize: none;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #722f37;
+      box-shadow: 0 0 6px rgba(114,47,55,0.5);
+    }
+
+    button {
+      padding: 1em;
+      background-color: #722f37;
+      color: #fdf5e6;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.1em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #c78b8b;
+    }
+
+    /* Highlight personal message */
+    .personal-message {
+      margin-top: 2.5em;
+      background: #722f37;
+      color: #fdf5e6;
+      padding: 1.5em;
+      border-radius: 14px;
+      text-align: center;
+      font-size: 1.1em;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    }
+
+    .personal-message strong {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Social links */
+    .social-links {
+      text-align: center;
+      margin-top: 2em;
+    }
+
+    .social-links a {
+      margin: 0 0.8em;
+      color: #722f37;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      color: #c78b8b;
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em;
+      border-top: 3px solid #c78b8b;
+      margin-top: 3em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section class="contact-hero">
+    <h2>Let’s Create Something Beautiful Together</h2>
+    <p>Whether it’s modeling, makeup artistry, or building confidence through creativity — Kaylee is ready to collaborate, inspire, and shine. Reach out below.</p>
+  </section>
+
+  <!-- Side by side container -->
+  <div class="contact-container">
+    <!-- Calendar -->
+    <section class="calendar-section">
+      <h3>My Availability</h3>
+      <iframe 
+        src="https://calendar.google.com/calendar/embed?src=yourcalendarID&ctz=America%2FLos_Angeles"
+        class="calendar-frame"
+        frameborder="0"
+        scrolling="no">
+      </iframe>
+      <p style="margin-top:1em; font-size:1em; color:#2d2d2d;">
+        🌸 Check the calendar to see when Kaylee is available for bookings, collaborations, and events.
+      </p>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+      <h3>Get In Touch</h3>
+      <form>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="personal-message">
+        <p><strong>Kaylee’s Mission:</strong> To empower confidence, embrace beauty from within, and inspire others while pursuing her dream career as a model, makeup artist, and future UCSD student.</p>
+      </div>
+
+      <div class="social-links">
+        <p>Connect with Kaylee:</p>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Portfolio</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Kaylee Chavez. All rights reserved.
+  </footer>
+</body>
+</html>

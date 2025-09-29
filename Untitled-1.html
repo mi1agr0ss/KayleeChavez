@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaylee Chavez - Not Just a Face</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    /* Color Palette
+      Charcoal: #2d2d2d
+      Wine Red: #722f37
+      Dairy Cream: #fdf5e6
+      Dusty Rose: #c78b8b
+    */
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdf5e6;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em 0;
+      border-bottom: 4px solid #c78b8b;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4em;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    nav {
+      background-color: #722f37;
+      text-align: center;
+      padding: 0.8em 0;
+    }
+
+    nav a {
+      color: #fdf5e6;
+      text-decoration: none;
+      margin: 0 1em;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #c78b8b;
+    }
+
+    .feature-image {
+      width: 100%;
+      text-align: center;
+      margin: 3em 0;
+    }
+
+    .feature-image img {
+      width: 85%;
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 4em 2em;
+      gap: 2em;
+      background-color: #fffdf8;
+    }
+
+    .about video {
+      border-radius: 15px;
+      max-width: 400px;
+      width: 100%;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .about-text {
+      max-width: 500px;
+    }
+
+    .about-text h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      color: #722f37;
+      margin-bottom: 0.5em;
+    }
+
+    section {
+      padding: 4em 2em;
+      text-align: center;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      color: #722f37;
+      margin-bottom: 1em;
+    }
+
+    /* Three Columns Layout */
+    .three-columns {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 3em; /* more spacing between columns */
+    }
+
+    .three-columns .column {
+      flex: 1 1 240px; /* slightly smaller */
+      max-width: 240px;
+      text-align: center;
+    }
+
+    /* Portrait-style black frames */
+    .portrait-frame {
+      background-color: #000;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.45);
+      width: 220px;   /* fixed width */
+      height: 340px;  /* fixed height (portrait shape) */
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-frame img {
+      width: 200px;   /* slightly smaller than frame */
+      height: 300px;  /* keeps even black border */
+      object-fit: cover;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .portrait-frame img:hover {
+      transform: scale(1.05);
+    }
+
+    .three-columns p {
+      margin-top: 0.8em;
+      font-weight: bold;
+      color: #2d2d2d;
+    }
+
+    footer {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em;
+      border-top: 3px solid #c78b8b;
+    }
+
+    footer a {
+      color: #c78b8b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+      }
+
+      .about video {
+        max-width: 100%;
+      }
+
+      .feature-image img {
+        width: 95%;
+      }
+
+      .three-columns {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="fade-text">Not just a face</h1>
+  </header>
+
+  <nav>
+    <a href="#about">Home</a>
+    <a href="#community">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="feature-image">
+    <img src="IMG_5762.jpg" alt="Kaylee Chavez by the ocean">
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-media">
+      <video controls autoplay muted loop>
+        <source src="ScreenRecording_09-27-2025 11-31-52_1.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! I’m Kaylee Chavez — passionate about modeling, makeup artistry, and empowering confidence through creativity. My journey blends elegance and strength, celebrating beauty from within and inspiring others to chase their dreams.</p>
+    </div>
+  </section>
+
+  <!-- Three Columns Section -->
+  <section id="community">
+    <h2>Explore</h2>
+    <div class="three-columns">
+      <div class="column">
+        <div class="portrait-frame">
+          <img src="IMG_5763.jpg" alt="About Column Image">
+        </div>
+        <p>About</p>
+      </div>
+      <div class="column">
+        <div class="portrait-frame">
+          <img src="IMG_5764.jpg" alt="Gallery Column Image">
+        </div>
+        <p>Gallery</p>
+      </div>
+      <div class="column">
+        <div class="portrait-frame">
+          <img src="IMG_5765.jpg" alt="Contact Column Image">
+        </div>
+        <p>Contact</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Kaylee Chavez. All rights reserved.
+  </footer>
+
+  <script>
+    const phrases = [
+      "Not just a face",
+      "Intellectual",
+      "The future",
+      "I’m Kaylee Chavez"
+    ];
+
+    let index = 0;
+    const textElement = document.getElementById("fade-text");
+
+    function changeText() {
+      textElement.style.opacity = 0; // fade out
+      setTimeout(() => {
+        index = (index + 1) % phrases.length;
+        textElement.textContent = phrases[index];
+        textElement.style.opacity = 1; // fade in
+      }, 1000);
+    }
+
+    setInterval(changeText, 2000);
+    textElement.style.opacity = 1; // start visible
+  </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ms. Oceanside - Beauty, Strength & Ambition</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    /* Global Styles */
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fff8f6;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #b11226; /* wine red */
+      color: white;
+      text-align: center;
+      padding: 2em 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5em;
+    }
+
+    header p {
+      font-style: italic;
+      margin-top: 0.5em;
+    }
+
+    nav {
+      background-color: #8c0f1e;
+      text-align: center;
+      padding: 0.8em 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1em;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 4em 2em;
+      gap: 2em;
+      background-color: #fdf4f2;
+    }
+
+    .about video {
+      border-radius: 15px;
+      max-width: 400px;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .about-text {
+      max-width: 500px;
+    }
+
+    .about-text h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      color: #8c0f1e;
+      margin-bottom: 0.5em;
+    }
+
+    .about-text p {
+      line-height: 1.6;
+    }
+
+    /* Sections */
+    section {
+      padding: 4em 2em;
+      text-align: center;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      color: #8c0f1e;
+      margin-bottom: 1em;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5em;
+    }
+
+    .gallery img {
+      width: 250px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #8c0f1e;
+      color: white;
+      text-align: center;
+      padding: 2em;
+    }
+
+    footer a {
+      color: #ffdede;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+      }
+
+      .about video {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Ms. Oceanside</h1>
+    <p>Grace. Passion. Purpose.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#community">Community</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section with Video -->
+  <section id="about" class="about">
+    <video controls autoplay muted loop>
+      <source src="ScreenRecording_09-27-2025 11-31-52_1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! I’m Ms. Oceanside — passionate about modeling, makeup artistry, and empowering confidence through creativity. My journey blends elegance and strength, celebrating beauty from within and inspiring others to chase their dreams.</p>
+    </div>
+  </section>
+
+  <!-- Community Section -->
+  <section id="community">
+    <h2>Community Involvement</h2>
+    <p>From volunteering locally to empowering youth programs, I strive to uplift others through leadership, compassion, and creativity.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="gallery1.jpg" alt="Model Pose">
+      <img src="gallery2.jpg" alt="Community Event">
+      <img src="gallery3.jpg" alt="Pageant Moment">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <footer id="contact">
+    <p>Connect with me on Instagram: <a href="#">@msoceanside</a></p>
+  </footer>
+</body>
+</html>

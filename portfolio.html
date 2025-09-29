@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaylee Chavez - Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    /* Color Palette
+      Charcoal: #2d2d2d
+      Wine Red: #722f37
+      Dairy Cream: #fdf5e6
+      Dusty Rose: #c78b8b
+    */
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdf5e6;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em 0;
+      border-bottom: 4px solid #c78b8b;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6em;
+    }
+
+    nav {
+      background-color: #722f37;
+      text-align: center;
+      padding: 0.8em 0;
+    }
+
+    nav a {
+      color: #fdf5e6;
+      text-decoration: none;
+      margin: 0 1em;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #c78b8b;
+    }
+
+    section {
+      padding: 3em 2em;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      color: #722f37;
+      margin-bottom: 0.5em;
+      font-size: 2.2em;
+      text-align: center;
+    }
+
+    section p {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 2em auto;
+      font-size: 1.1em;
+      color: #444;
+    }
+
+    /* Portfolio grid */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8em;
+    }
+
+    .portfolio-item {
+      background-color: #000;
+      border-radius: 12px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .portfolio-item img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .portfolio-item:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    .caption {
+      margin-top: 0.8em;
+      font-weight: bold;
+      color: #2d2d2d;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #722f37;
+      color: #fdf5e6;
+      text-align: center;
+      padding: 2em;
+      border-top: 3px solid #c78b8b;
+      margin-top: 3em;
+    }
+
+    @media (max-width: 768px) {
+      .portfolio-item img {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portfolio</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Modeling Section -->
+  <section>
+    <h2>Modeling</h2>
+    <p>From editorial to lifestyle, Kaylee’s modeling work reflects confidence, elegance, and versatility.</p>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="IMG_5762.jpg" alt="Modeling Look 1">
+        <div class="caption">Editorial Glam</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="IMG_5763.jpg" alt="Modeling Look 2">
+        <div class="caption">Lifestyle Portrait</div>
+      </div>
+      <!-- Add more modeling images here -->
+    </div>
+  </section>
+
+  <!-- Makeup Artistry Section -->
+  <section>
+    <h2>Makeup Artistry</h2>
+    <p>Kaylee’s artistry highlights natural beauty while embracing bold, creative looks for stage and photoshoots.</p>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="IMG_5764.jpg" alt="Makeup Look 1">
+        <div class="caption">Bold Eyeshadow</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="IMG_5765.jpg" alt="Makeup Look 2">
+        <div class="caption">Natural Glow</div>
+      </div>
+      <!-- Add more makeup artistry images here -->
+    </div>
+  </section>
+
+  <!-- Pageantry Section -->
+  <section>
+    <h2>Pageantry</h2>
+    <p>Crowned <strong>Ms. Oceanside 2025</strong>, Kaylee represents grace, intelligence, and ambition on and off the stage.</p>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="IMG_5762.jpg" alt="Pageant Image 1">
+        <div class="caption">Ms. Oceanside 2025</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="IMG_5763.jpg" alt="Pageant Image 2">
+        <div class="caption">Evening Gown Competition</div>
+      </div>
+      <!-- Add more pageant images here -->
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Kaylee Chavez. All rights reserved.
+  </footer>
+</body>
+</html>
+
